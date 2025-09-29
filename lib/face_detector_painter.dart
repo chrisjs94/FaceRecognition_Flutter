@@ -10,10 +10,10 @@ class FaceDetectorPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    final paint = Paint()
-      ..color = Colors.red
-      ..strokeWidth = 2.0
-      ..style = PaintingStyle.stroke;
+    // final paint = Paint()
+    //   ..color = Colors.red
+    //   ..strokeWidth = 2.0
+    //   ..style = PaintingStyle.stroke;
     facesData.forEach((key, value) {
       //final scaleX = size.width / imageSize.width;
       final scaleY = size.height / imageSize.height;
